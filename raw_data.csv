@@ -1,0 +1,6 @@
+| Name | Region | Sales | Date       |
+| ---- | ------ | ----- | ---------- |
+| Ram  | East   | 200   | 2024-01-01 |
+| Sita | West   | NaN   | 2024-01-02 |
+| Ram  | East   | 200   | 2024-01-01 |
+| Hari | North  | 300   | 2024-01-03 |
